@@ -27,6 +27,7 @@ And this is how it looks when you are done. Once again, you can select a Biologi
 
 ---
 Setting up biological replicates is optional. Your analysis will run even if you skip this.
+
 Now that we are done setting up Sample and Probe lists, it is time to assign them to wells.
 
 ---
