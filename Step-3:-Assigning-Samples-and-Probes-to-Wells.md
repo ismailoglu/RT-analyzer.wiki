@@ -5,9 +5,11 @@ To assign the Samples and Probes to wells we go back to the Plates section. You 
 ---
 To allocate a Sample or Probe to a Well you need to select it and then click on the Sample or Probe name from the list below. 
 
-There are two ways to select a Well. You can either select a Well individually by clicking on it or click on a Column header (1,2,...) or Row header (A,B,...) to select the whole Column or Row. In the figure Columns 1 and 2 have been selected:
+There are two ways to select a Well. You can either select a Well individually by clicking on it or click on a Column header (1,2,...) or Row header (A,B,...) to select the whole Column or Row:
 
-[[https://github.com/ismailoglu/RT-Analyzer/blob/master/images/screenshots/3.2.png | width = 400em ]]
+You can see how it works in the video below:
+
+[[https://github.com/ismailoglu/RT-Analyzer/blob/master/images/screenshots/3.3.gif | width = 400em ]]
 
 ---
 
