@@ -1,5 +1,3 @@
-# How to use RT-Analyzer
-## Step 1: Upload your file
 When you arrive at the RT-Analyzer home page, this is what you will see:
 
 [[https://github.com/ismailoglu/RT-Analyzer/blob/master/images/screenshots/1.1.png | width = 800em ]]
