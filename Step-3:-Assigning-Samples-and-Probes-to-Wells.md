@@ -19,7 +19,7 @@ When you are done, it will look like this. If you had empty Wells on your reacti
 
 ---
 
-**Pro Tip: **If you uploaded a file that already contained Sample and Probe information as shown in Step 2, list generation and assignment will be done automatically. You just need to setup the Biological Replicates Groups if you need to.
+**Pro Tip:** If you uploaded a file that already contained Sample and Probe information as shown in Step 2, list generation and assignment will be done automatically. You just need to setup the Biological Replicates Groups if you need to.
 
 We are done collecting information and now we can go ahead to process the data.
 
