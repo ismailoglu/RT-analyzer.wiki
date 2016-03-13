@@ -18,11 +18,3 @@ And then "Choose File":
 Finally, point to your file of choice, click "Open" and you are done!
 [[https://github.com/ismailoglu/RT-Analyzer/blob/master/images/screenshots/1.6.png | width = 800em ]]
 ---
-## Step 2: Setup your Samples and Probes
-If you loaded a minimal file that only had Well locations and Ct values, you will see the following:
-[[https://github.com/ismailoglu/RT-Analyzer/blob/master/images/screenshots/2.1.png | width = 800em ]]
----
-Not very different from the initial page, right? Because we first have to tell the app which well contained which Sample and Probe. We start doing this by adding a list of Samples and Probes using the highlighted area:
-[[https://github.com/ismailoglu/RT-Analyzer/blob/master/images/screenshots/2.2.png | width = 800em ]] 
----
- 
