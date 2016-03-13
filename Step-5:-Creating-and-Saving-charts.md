@@ -46,7 +46,7 @@ And this is how it would look like if the bars were grouped by Probe and error b
 
 ---
 
-You will notice that the Sample and Probe lists appeared again under the dropdown menus. By unchecking the boxes you can remove Samples or Probes from the graphs.
+You will notice that the Sample and Probe lists appeared again under the dropdown menus. By unchecking the boxes and clicking "Chart Data" button again, you can remove Samples or Probes from the graphs.
 
 The following graph was drawn by removing Probes ACTB and LMO2 and Patient 1, 2, 3 and 4 groups.
 
@@ -54,3 +54,8 @@ The following graph was drawn by removing Probes ACTB and LMO2 and Patient 1, 2,
 
 ---
 
+Finally, if you want to save a graph you like all you have to do is right click and Save Image As (or related option given by your browser)
+
+[[https://github.com/ismailoglu/RT-Analyzer/blob/master/images/screenshots/5.9.png | width = 800em ]] 
+
+ 
