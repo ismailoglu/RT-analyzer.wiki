@@ -4,4 +4,9 @@ If you loaded a minimal file that only had Well locations and Ct values, you wil
 Not very different from the initial page, right? Because we first have to tell the app which well contains which Sample and Probe. We start doing this by adding a list of Samples and Probes using the highlighted area:
 [[https://github.com/ismailoglu/RT-Analyzer/blob/master/images/screenshots/2.2.png | width = 800em ]] 
 ---
- 
+You simply enter the Sample or Probe name in the appropriate box and click the button:
+[[https://github.com/ismailoglu/RT-Analyzer/blob/master/images/screenshots/2.3.png | width = 800em ]] 
+---
+Repeat the process until you add all Samples and Probes. In this imaginary experiment we have 12 Samples and 3 Probes.
+[[https://github.com/ismailoglu/RT-Analyzer/blob/master/images/screenshots/2.4.png | width = 800em ]] 
+---
