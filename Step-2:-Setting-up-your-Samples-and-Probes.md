@@ -10,3 +10,6 @@ You simply enter the Sample or Probe name in the appropriate box and click the b
 Repeat the process until you add all Samples and Probes. In this imaginary experiment we have 12 Samples and 3 Probes.
 [[https://github.com/ismailoglu/RT-Analyzer/blob/master/images/screenshots/2.4.png | width = 800em ]] 
 ---
+You will notice two dropdown lists to pick your Control Sample and Control Probe. You don't have to pick a Control Sample, but you have to pick a Control Probe to run the analysis. This probe will be used as the internal control.
+[[https://github.com/ismailoglu/RT-Analyzer/blob/master/images/screenshots/2.5.png | width = 800em ]] 
+---
