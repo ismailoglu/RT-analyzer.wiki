@@ -20,4 +20,6 @@ And this is how it looks when you are done. Once again, you can select a Biologi
 [[https://github.com/ismailoglu/RT-Analyzer/blob/master/images/screenshots/2.7.png | width = 800em ]]
 ---
 Setting up biological replicates is optional. Your analysis will run even if you skip this.
+
 ---
+Now that we are done setting up Sample and Probe lists, it is time to assign them to wells.
