@@ -11,3 +11,11 @@ There are two ways to select a Well. You can either select a Well individually b
 
 ---
 
+When you are done, it will look like this. If you had empty Wells on your reaction plate, it is OK to leave them blank here:
+
+[[https://github.com/ismailoglu/RT-Analyzer/blob/master/images/screenshots/3.4.png | width = 800em ]]
+
+---
+
+We are done collecting information and now we can go ahead to process the data.
+
