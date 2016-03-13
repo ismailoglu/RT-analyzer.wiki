@@ -3,7 +3,7 @@
 When you arrive at the RT-Analyzer home page, this is what you will see:
 [[https://github.com/ismailoglu/RT-Analyzer/blob/master/images/screenshots/1.1.png | width = 800em ]]
 ------
-First thing you need to do is to upload a file. Currently, RT-Analyzer only excepts ".csv" files (comma separated values). You can arrange your data in Excel as shown in the picture below and "Save As" ".csv":
+First thing you need to do is to upload a file. Currently, RT-Analyzer only accepts ".csv" files (comma separated values). You can arrange your data in Excel as shown in the picture below and "Save As" ".csv":
 [[https://github.com/ismailoglu/RT-Analyzer/blob/master/images/screenshots/1.2.png | width = 300em ]]
 ---
 The file above shows the minimum amount of data in the .csv file: Well location (A1, A2 etc) and Threshold cycle number (Ct). Additionally, you can include Sample and Probe names for each reaction. As shown here:
