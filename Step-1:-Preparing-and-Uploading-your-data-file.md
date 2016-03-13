@@ -32,3 +32,4 @@ Finally, point to your file of choice, click "Open" and you are done!
 ---
 Time to move on to Step 2 to setup our Sample and Probe lists.
 
+[Step 2: Setting up your Samples and Probes](./Step-2:-Setting-up-your-Sample-and-Probe-Lists)
