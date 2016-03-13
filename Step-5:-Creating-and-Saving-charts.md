@@ -14,7 +14,7 @@ With the first menu you select what data needs to be shown on the chart: Data fr
 
 ---
 
-Second menu asks whether you want the graph to be organized by Samples or Probes. (if the meaning of this is not clear no don't worry, we will look at some samples below.)
+Second menu asks whether you want the graph to be organized by Samples or Probes. (if the meaning of this is not clear now don't worry, we will look at some examples below.)
 
 [[https://github.com/ismailoglu/RT-Analyzer/blob/master/images/screenshots/5.3.png | width = 800em ]]  
 
@@ -26,4 +26,15 @@ And finally error bars. Standard deviation, standard error or nothing.
 
 ---
 
+Ready? Picked all your options? Go ahead, press the "Chart Data" button!
+
+[[https://github.com/ismailoglu/RT-Analyzer/blob/master/images/screenshots/5.5.png | width = 800em ]]  
+
+---
+
+OK, let's look at this example:
+
+[[https://github.com/ismailoglu/RT-Analyzer/blob/master/images/screenshots/5.6.png | width = 800em ]]  
+
+---
 
