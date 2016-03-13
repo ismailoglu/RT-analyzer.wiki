@@ -30,4 +30,6 @@ Setting up biological replicates is optional. Your analysis will run even if you
 
 Now that we are done setting up Sample and Probe lists, it is time to assign them to wells.
 
+[Step 3: Assigning Samples and Probes to Wells](./Step-3:-Assigning-Samples-and-Probes-to-Wells)
+
 ---
