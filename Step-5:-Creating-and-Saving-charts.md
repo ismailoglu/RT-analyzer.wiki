@@ -54,8 +54,12 @@ The following graph was drawn by removing Probes ACTB and LMO2 and Patient 1, 2,
 
 ---
 
-Finally, if you want to save a graph you like all you have to do is right click and Save Image As (or related option given by your browser)
+Finally, if you want to save a graph you like all you have to do is right click and choose "Save Image As..." (or related option presented by your browser)
 
 [[https://github.com/ismailoglu/RT-Analyzer/blob/master/images/screenshots/5.9.png | width = 800em ]] 
+
+--- 
+
+OK, let's wrap this up.
 
  
