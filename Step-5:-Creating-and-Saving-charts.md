@@ -38,3 +38,19 @@ OK, let's look at this example:
 
 ---
 
+This graph shows Biological Replicate data normalized to Patient 1 group. The bars are grouped by Samples and Standard error is used as error bars (The bars should be smaller in a real experiment.
+
+And this is how it would look like if the bars were grouped by Probe and error bars were removed:
+
+[[https://github.com/ismailoglu/RT-Analyzer/blob/master/images/screenshots/5.7.png | width = 800em ]]  
+
+---
+
+You will notice that the Sample and Probe lists appeared again under the dropdown menus. By unchecking the boxes you can remove Samples or Probes from the graphs.
+
+The following graph was drawn by removing Probes ACTB and LMO2 and Patient 1, 2, 3 and 4 groups.
+
+[[https://github.com/ismailoglu/RT-Analyzer/blob/master/images/screenshots/5.8.png | width = 800em ]]  
+
+---
+
