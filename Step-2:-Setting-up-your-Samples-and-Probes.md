@@ -13,3 +13,6 @@ Repeat the process until you add all Samples and Probes. In this imaginary exper
 You will notice two dropdown lists to pick your Control Sample and Control Probe. You don't have to pick a Control Sample, but you have to pick a Control Probe to run the analysis. This probe will be used as the internal control.
 [[https://github.com/ismailoglu/RT-Analyzer/blob/master/images/screenshots/2.5.png | width = 800em ]] 
 ---
+Under the control sample menu, you will see the area where you can create your Biological Replicate Groups.Put the name of the group in the form, check the samples that should be in the group and press the marked button:
+[[https://github.com/ismailoglu/RT-Analyzer/blob/master/images/screenshots/2.6.png | width = 800em ]] 
+---
