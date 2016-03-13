@@ -5,6 +5,7 @@ When you arrive at the RT-Analyzer home page, this is what you will see:
 
 ------
 First thing you need to do is to upload a file. Currently, RT-Analyzer only accepts ".csv" files (comma separated values). You can arrange your data in Excel as shown in the picture below and "Save As" ".csv":
+
 [[https://github.com/ismailoglu/RT-Analyzer/blob/master/images/screenshots/1.2.png | width = 300em ]]
 
 ---
