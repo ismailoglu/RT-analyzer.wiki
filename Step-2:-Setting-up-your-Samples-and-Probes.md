@@ -16,3 +16,8 @@ You will notice two dropdown lists to pick your Control Sample and Control Probe
 Under the control sample menu, you will see the area where you can create your Biological Replicate Groups.Put the name of the group in the form, check the samples that should be in the group and press the marked button:
 [[https://github.com/ismailoglu/RT-Analyzer/blob/master/images/screenshots/2.6.png | width = 800em ]] 
 ---
+And this is how it looks when you are done. Once again, you can select a Biological Replicates Group to be the control. When you select a Group your control sample selection will be cleared and vice versa. You can only have one:
+[[https://github.com/ismailoglu/RT-Analyzer/blob/master/images/screenshots/2.7.png | width = 800em ]]
+---
+Setting up biological replicates is optional. Your analysis will run even if you skip this.
+---
