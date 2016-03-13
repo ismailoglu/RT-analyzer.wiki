@@ -2,19 +2,27 @@
 ## Step 1: Upload your file
 When you arrive at the RT-Analyzer home page, this is what you will see:
 [[https://github.com/ismailoglu/RT-Analyzer/blob/master/images/screenshots/1.1.png | width = 800em ]]
+
 ------
 First thing you need to do is to upload a file. Currently, RT-Analyzer only accepts ".csv" files (comma separated values). You can arrange your data in Excel as shown in the picture below and "Save As" ".csv":
 [[https://github.com/ismailoglu/RT-Analyzer/blob/master/images/screenshots/1.2.png | width = 300em ]]
+
 ---
 The file above shows the minimum amount of data in the .csv file: Well location (A1, A2 etc) and Threshold cycle number (Ct). Additionally, you can include Sample and Probe names for each reaction. As shown here:
 [[https://github.com/ismailoglu/RT-Analyzer/blob/master/images/screenshots/1.3.png | width = 400em ]]
+
 ---
 When your file is ready click on "Add Plate 1" button:
 [[https://github.com/ismailoglu/RT-Analyzer/blob/master/images/screenshots/1.4.png | width = 800em ]]
+
 ---
 And then "Choose File":
 [[https://github.com/ismailoglu/RT-Analyzer/blob/master/images/screenshots/1.5.png | width = 800em ]]
+
 ---
 Finally, point to your file of choice, click "Open" and you are done!
 [[https://github.com/ismailoglu/RT-Analyzer/blob/master/images/screenshots/1.6.png | width = 800em ]]
+
 ---
+Time to move on to Step 2 to setup our Sample and Probe lists.
+
