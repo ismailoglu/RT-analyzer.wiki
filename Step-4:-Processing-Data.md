@@ -19,3 +19,9 @@ The second table shows the data normalized to the Control Sample or Control Biol
 RT-Analyzer calculates other statistics (e.g. standard deviation, standard error), but these tables are hidden to keep the look cleaner. If you would like to see them you can use the checkboxes highlighted here:
 
 [[https://github.com/ismailoglu/RT-Analyzer/blob/master/images/screenshots/4.3.png | width = 800em ]]
+
+---
+
+Time to make some charts:
+
+[Step 5: Creating and Saving charts](./Step-5:-Creating-and-Saving-charts)
