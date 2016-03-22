@@ -1,3 +1,5 @@
+RT-Analyzer is a cloud app. That means you don't need to install anything and you can access it through any web browser simply by going to [http://rtanalyzer.labratapps.com](http://rtanalyzer.labratapps.com) 
+
 When you arrive at the RT-Analyzer home page, this is what you will see:
 
 [[https://github.com/ismailoglu/RT-Analyzer/blob/master/images/screenshots/1.1.png | width = 800em ]]
