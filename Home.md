@@ -4,7 +4,7 @@ RT-Analyzer is a free cloud app that helps you analyze your qRT-PCR data and cre
 
 In other words, RT-Analyzer helps you go from this:
 
-[[https://github.com/ismailoglu/RT-Analyzer/blob/master/images/screenshots/1.3.png | width = 400em ]]
+[[https://github.com/ismailoglu/RT-Analyzer/blob/master/images/screenshots/1.3.png | width = 200em ]]
 
 to this
 
