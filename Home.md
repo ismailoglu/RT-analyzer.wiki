@@ -1,6 +1,16 @@
-## How to use RT-Analyzer
+## RT-Analyzer
 
-Here's how to analyze your data with RT-Analyzer. In 5 simple steps:
+RT-Analyzer is a free cloud app that helps you analyze your qRT-PCR data and create beautiful graphs.
+
+In other words, RT-Analyzer helps you go from this:
+
+[[https://github.com/ismailoglu/RT-Analyzer/blob/master/images/screenshots/1.3.png | width = 400em ]]
+
+to this
+
+[[https://github.com/ismailoglu/RT-Analyzer/blob/master/images/screenshots/0.1.png | width = 400em ]]
+
+in 5 easy steps:
 
 [Step 1: Preparing and Uploading your data file](./Step-1:-Preparing-and-Uploading-your-data-file)
 
