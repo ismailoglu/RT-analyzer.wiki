@@ -30,6 +30,6 @@ Finally, point to your file of choice, click "Open" and you are done!
 [[https://github.com/ismailoglu/RT-Analyzer/blob/master/images/screenshots/1.6.png | width = 800em ]]
 
 ---
-Time to move on to Step 2 to setup our Sample and Probe lists.
+If you have more files you can keep adding by clicking "Add Plate 2" button, which appeared after we added Plate 1, and following the same steps. When you are done come meet us at Step 2 to setup your Sample and Probe lists.
 
 [Step 2: Setting up your Samples and Probes](./Step-2:-Setting-up-your-Sample-and-Probe-Lists)
