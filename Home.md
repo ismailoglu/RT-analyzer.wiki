@@ -1,10 +1,10 @@
 ## RT-Analyzer
 
-[RT-Analyzer](http://rtanalyzer.labratapps.com) is a free cloud app (i.e. it works in your browser, no need to install anything!) that helps you analyze your qRT-PCR data and create beautiful graphs.
+[RT-Analyzer](http://rtanalyzer.labratapps.com) is a free web-app that helps you analyze your qRT-PCR data and create beautiful graphs.
 
 [[https://github.com/ismailoglu/RT-Analyzer/blob/master/images/screenshots/0.1.png | width = 600em ]]
 
-in 5 easy steps:
+And all that happens in 5 easy steps:
 
 [Step 1: Preparing and Uploading your data file](./Step-1:-Preparing-and-Uploading-your-data-file)
 
