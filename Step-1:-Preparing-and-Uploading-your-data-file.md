@@ -5,7 +5,8 @@ When you arrive at the RT-Analyzer home page, this is what you will see:
 [[https://github.com/ismailoglu/RT-Analyzer/blob/master/images/screenshots/1.1.png | width = 800em ]]
 
 ------
-First thing you need to do is to upload a file. For the time being, RT-Analyzer only accepts ".csv" files (comma separated values). You can arrange your data in Excel as shown in the picture below and "Save As" ".csv":
+First thing you need to do is to upload a data file. 
+Currently, RT-Analyzer only accepts ".csv" files (comma separated values). You can arrange your data in Excel as shown in the picture below and "Save As" ".csv":
 
 [[https://github.com/ismailoglu/RT-Analyzer/blob/master/images/screenshots/1.2.png | width = 300em ]]
 
@@ -30,6 +31,6 @@ Finally, point to your file of choice, click "Open" and you are done!
 [[https://github.com/ismailoglu/RT-Analyzer/blob/master/images/screenshots/1.6.png | width = 800em ]]
 
 ---
-If you have more files you can keep adding by clicking "Add Plate 2" button, which appeared after we added Plate 1, and following the same steps. When you are done come meet us at Step 2 to setup your Sample and Probe lists.
+If you have more files you can keep adding by clicking the "Add Plate 2" button, which appeared after we added Plate 1, and following the same steps. When you are done come meet us at Step 2 to setup your Sample and Probe lists.
 
 [Step 2: Setting up your Samples and Probes](./Step-2:-Setting-up-your-Sample-and-Probe-Lists)
