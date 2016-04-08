@@ -10,7 +10,7 @@ First thing you need to do is to upload a file. For the time being, RT-Analyzer 
 [[https://github.com/ismailoglu/RT-Analyzer/blob/master/images/screenshots/1.2.png | width = 300em ]]
 
 ---
-The file above shows the minimum amount of data in the .csv file: Well location (A1, A2 etc) and Threshold cycle number (Ct). Additionally, you can include Sample and Probe names for each reaction. As shown here:
+The file above, (which you can download [right here](https://github.com/ismailoglu/RT-Analyzer/blob/master/images/screenshots/RT-Analyzer-Sample_dataset-minimal.csv)) shows the minimum amount of data in the .csv file: Well location (A1, A2 etc) and Threshold cycle number (Ct). Additionally, you can include Sample and Probe names for each reaction. As shown here:
 
 [[https://github.com/ismailoglu/RT-Analyzer/blob/master/images/screenshots/1.3.png | width = 400em ]]
 
