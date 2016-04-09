@@ -7,4 +7,5 @@ We are especially interested in hearing about comparisons between your current m
 Stay tuned for updates!
 
 **Note:** For those of you wondering how the analysis is done, we are using this protocol:
+
 [Analyzing real-time PCR data by the comparative CT method](http://www.nature.com/nprot/journal/v3/n6/full/nprot.2008.73.html), Nature Protocols 3, 1101 - 1108 (2008) 
