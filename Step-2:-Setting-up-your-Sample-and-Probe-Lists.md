@@ -10,7 +10,7 @@ You simply enter the Sample or Probe name in the appropriate box and click the b
 [[https://github.com/ismailoglu/RT-Analyzer/blob/master/images/screenshots/2.3.gif | width = 800em ]] 
 
 ---
-Repeat the process until you add all Samples and Probes. In this imaginary experiment we have 12 Samples and 3 Probes.
+Repeat the process until all Samples and Probes are on the list. In this imaginary experiment we have 12 Samples and 3 Probes.
 [[https://github.com/ismailoglu/RT-Analyzer/blob/master/images/screenshots/2.4.png | width = 800em ]] 
 
 ---
