@@ -62,4 +62,4 @@ Finally, if you want to save a graph you like all you have to do is right click 
 
 OK, let's wrap this up.
 
-[Step 6: Conclusion](./Step-6:-Conclusion)
+[Step 6: Conclusion and Next steps](./Step-6:-Conclusion-and-Next-steps)
