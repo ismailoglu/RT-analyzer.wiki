@@ -1,4 +1,4 @@
-If you loaded a minimal file that only had Well locations and Ct values, you will see the following:
+If you loaded the full file with Sample and Probe names, you can skip ahead to the end of [Step 3](./Step-3:-Assigning-Samples-and-Probes-to-Wells), but if you loaded the minimal file that only had Well locations and Ct values, you will see the following:
 [[https://github.com/ismailoglu/RT-Analyzer/blob/master/images/screenshots/2.1.png | width = 800em ]]
 
 ---
